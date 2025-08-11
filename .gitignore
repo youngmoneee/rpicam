@@ -1,1 +1,13 @@
-GEMINI.md
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Env
+.env
+.env.*
+
+# Images
+/images/
